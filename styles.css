@@ -66,3 +66,27 @@ figcaption {
   color: #555;
   font-size: 0.875rem;
 }
+@media (min-width: 1024px) {
+  main h1 {
+    font-size: clamp(2.5rem, 3.2vw, 3rem);
+  }
+
+  main nav {
+    gap: 1.25rem;
+  }
+
+  main nav svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  main figure img {
+    width: clamp(420px, 30vw, 480px);
+    max-width: 100%;
+    height: auto;
+  }
+
+  main figcaption {
+    font-size: 1rem;
+  }
+}
