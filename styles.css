@@ -1,95 +1,68 @@
-@charset "UTF-8
-/*
-stylesheet for ramirogarcia.xyz
-*/
-
-/* Reset some default styles for better consistency */
-html, body {
-  margin: 0;
-  padding: 0;
-  font-size: 14px;
-}
-
-/* Set a background color and default font */
 html {
-  font-family: 'Open Sans', sans-serif;
-  background-color: #f0f8ff;
+  color: #222;
+  background: #faf9f6;
+  font: 100%/1.5 system-ui, sans-serif;
 }
 
-/* Create a container to center content and add some spacing */
-.container {
-  max-width: 920px;
-  margin: auto;
-  padding: 2em;
-  box-sizing: border-box;
+body {
+  margin: 0;
 }
 
-/* Style headings for better hierarchy */
-h2 {
-  margin-top: 2em;
-  margin-bottom: 0.25em;
+main {
+  max-width: 28rem;
+  margin-inline: auto;
+  padding: clamp(2rem, 8vw, 5rem) 1.25rem;
+  text-align: center;
 }
 
-/* Lists (all will be the same) except the header icons see: .contact-icons */
-ul {
-  padding: 0;
+h1 {
+  margin: 0;
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  line-height: 1.2;
 }
 
-li {
-  list-style: inside;
-  text-indent: -1em;
-  padding-left: 1em;
-}
-
-/* Header */
-.contact-icons {
+nav {
   display: flex;
-}
-
-.contact-icons li {
-  margin-right: 1em;
-  margin-bottom: 0;
-  list-style: none;
-  text-indent: 0;
-  padding-left: 0;
-}
-
-/* Links */
-a.hiddenlink {
-  color: #708090;
-  text-decoration: none;
-  transition: 0.2s;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 0.75rem;
+  margin: 0.75rem 0 1.75rem;
 }
 
 a {
-  color: #0074D9;
-  text-decoration: none;
-  cursor: pointer;
+  display: block;
+  color: inherit;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
 }
 
-a:hover {
-  text-decoration: underline;
+a:hover,
+a:focus-visible {
+  background-color: #eeede8;
 }
 
-/* Home news feed */
-.news {
-  display: inline;
+a svg {
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+  fill: currentColor;
 }
 
-.dateline {
-  color: #708090;
+img {
+  display: inline-block;
+  vertical-align: top;
+  width: 100%;
+  max-width: 18rem;
+  height: auto;
+  border-radius: 0.5rem;
 }
 
-/* Media queries for responsive design */
-@media screen and (max-width: 600px) {
-  body {
-    font-size: 0.875rem;
-  }
-
-  .container {
-    min-width: 100%;
-    margin: 1em;
-  }
+figure {
+  margin: 0;
 }
-/*
-end of stylesheet*/
+
+figcaption {
+  margin-top: 0.5rem;
+  color: #555;
+  font-size: 0.875rem;
+}
